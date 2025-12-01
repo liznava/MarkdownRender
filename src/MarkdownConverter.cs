@@ -44,6 +44,13 @@ namespace Microsoft.PowerShell.MarkdownRender
         /// Gets the AST of the Markdown string.
         /// </summary>
         public Markdig.Syntax.MarkdownDocument Tokens { get; internal set; }
+        
+        /// Return the rendered HTML representation
+        public override string ToString()
+        {
+            return this.Html ?? string.Empty;
+        }
+
     }
 
     /// <summary>
